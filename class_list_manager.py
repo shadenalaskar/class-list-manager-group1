@@ -23,12 +23,19 @@ def names_starting_with(names, letter):
         if name.startswith(letter):
             result.append(name)
     return result
-
+    
+# Written by: Maryam (task 5)
+def remove_duplicates(names):
+    unique_names = []
+    for name in names:
+        if name not in unique_names:
+            unique_names.append(name)
+    return unique_names
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
     print("Number of names:", count_names(names))
     print("Search for Ghaliah:", search_name(names, "Ghaliah"))
-
+    print("Names without duplicates:", remove_duplicates(names))
 main()
 

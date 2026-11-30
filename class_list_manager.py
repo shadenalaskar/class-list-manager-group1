@@ -43,5 +43,6 @@ def main():
     print("Search for Ghaliah:", search_name(names, "Ghaliah"))
     print("Names in alphabetical order:", sort_names(names))
     print("Names without duplicates:", remove_duplicates(names))
+    print("Names starting with S:", names_starting_with(names, "S"))
 main()
 

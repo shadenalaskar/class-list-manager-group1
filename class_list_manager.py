@@ -16,6 +16,11 @@ def count_names(names):
 def search_name(names, name):
     return name in names
 
+# Written by: Ghaliah (task 3)
+def sort_names(names):
+    sorted_names = sorted (names)
+    return sorted_names
+
 # Written by: Rahaf (task 4)
 def names_starting_with(names, letter):
     result = []
@@ -36,6 +41,7 @@ def main():
     print("Class list:", names)
     print("Number of names:", count_names(names))
     print("Search for Ghaliah:", search_name(names, "Ghaliah"))
+    print("Names in alphabetical order:", sort_names(names))
     print("Names without duplicates:", remove_duplicates(names))
 main()
 
